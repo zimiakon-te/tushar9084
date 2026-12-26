@@ -1,0 +1,8 @@
+{
+  "name": "Remix তুষার হিসাব",
+  "description": "Personal financial ledger app for Tushar with income, expense categories, market expenses, dues tracking, and WhatsApp reminders in Bengali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
